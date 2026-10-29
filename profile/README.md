@@ -23,10 +23,10 @@ opt-in, in a per-pod Virtualization.framework micro-VM through the `vm` RuntimeC
 
 ## status
 
-Pre-1.0. Pre-releases only, on the [k3sm releases page](https://github.com/k3sm-io/k3sm/releases);
-the latest is v0.1.7, of 2026-10-05. There is no stable release line yet, and no compatibility
-promise between pre-releases. One maintainer. Multi-node clusters are a preview across two Macs;
-they graduate in a later release.
+Pre-1.0. Releases are on the [k3sm releases page](https://github.com/k3sm-io/k3sm/releases);
+the latest is v0.2.3, released 2026-10-29. There is no compatibility promise between releases
+before 1.0. One maintainer. Multi-node clusters are a preview across two Macs; they graduate in a
+later release.
 
 ## where to start
 
