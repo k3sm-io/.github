@@ -1,3 +1,26 @@
+<!-- markframe:start -->
+<p align="center">
+  <img src="./brand/readme/hero.svg" width="100%" alt="k3sm -- k3sm on Apple Silicon. Native Darwin pods."/>
+</p>
+
+<p align="center">
+  <a href="https://k3sm.io"><img src="./brand/readme/nav-k3sm-io.svg" alt="k3sm.io"/></a>&nbsp;
+  <a href="https://github.com/k3sm-io/k3sm/blob/main/docs/user/quickstart.md"><img src="./brand/readme/nav-quickstart.svg" alt="Quickstart"/></a>&nbsp;
+  <a href="https://github.com/k3sm-io/k3sm/blob/main/docs/user/limitations.md"><img src="./brand/readme/nav-limitations.svg" alt="Limitations"/></a>&nbsp;
+  <a href="https://github.com/k3sm-io/k3sm/discussions"><img src="./brand/readme/nav-discussions.svg" alt="Discussions"/></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/k3sm-io/k3sm"><img src="./brand/readme/card-k3sm-io-k3sm.svg" width="48.8%" alt="k3sm-io/k3sm"/></a>&nbsp;
+  <a href="https://github.com/k3sm-io/runtimed"><img src="./brand/readme/card-k3sm-io-runtimed.svg" width="48.8%" alt="k3sm-io/runtimed"/></a>
+  <br/>
+  <a href="https://github.com/k3sm-io/darwin-net"><img src="./brand/readme/card-k3sm-io-darwin-net.svg" width="48.8%" alt="k3sm-io/darwin-net"/></a>&nbsp;
+  <a href="https://github.com/k3sm-io/apis"><img src="./brand/readme/card-apis-linux-guest.svg" width="48.8%" alt="apis &amp; linux-guest"/></a>
+</p>
+
+---
+<!-- markframe:end -->
+
 # k3sm
 
 k3sm is a macOS-native Kubernetes distribution for Apple Silicon, the macOS/arm64 analog of
