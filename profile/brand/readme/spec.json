@@ -1,0 +1,144 @@
+{
+  "palette": "github-slate",
+  "palette_overrides": {
+    "bg": "#0a0b0d",
+    "card": "#101216",
+    "subcard": "#161920",
+    "chip": "#1a1d24",
+    "border": "#23262c",
+    "border_light": "#454a53",
+    "fg": "#f3f4f6",
+    "muted": "#9aa1a9",
+    "dim": "#6b7177",
+    "cyan": "#7d97ff",
+    "blue": "#6f88fe",
+    "violet": "#b9c5ff",
+    "teal": "#4cc287",
+    "amber": "#e0a33e",
+    "coral": "#c9302c"
+  },
+  "attribution": false,
+  "divider": true,
+  "hero": {
+    "wordmark": "k3sm",
+    "eyebrow": "MACOS-NATIVE KUBERNETES  \u00b7  APPLE SILICON",
+    "mark": {
+      "svg_file": "../k3sm-mark-flutter.svg",
+      "preserve_colors": true,
+      "tile_from": "#070d3d",
+      "tile_to": "#05092b",
+      "tile_border": "#3a4380"
+    },
+    "headline": [
+      "k3sm on Apple Silicon.",
+      "Native Darwin pods."
+    ],
+    "headline_second_accent": "cyan",
+    "subtitle": [
+      "Pods run as Seatbelt-confined arm64 Mach-O processes on macOS.",
+      "Embeds standard Kubernetes control plane + opt-in arm64 micro-VMs."
+    ],
+    "chips": [
+      {
+        "label": "Native Darwin Pods",
+        "accent": "cyan"
+      },
+      {
+        "label": "Seatbelt + APFS",
+        "accent": "blue"
+      },
+      {
+        "label": "Apache-2.0",
+        "accent": "teal"
+      }
+    ],
+    "schematic": {
+      "title": "NATIVE POD PATH",
+      "left": {
+        "title": "APIS",
+        "sub": "gRPC + CRD"
+      },
+      "center": {
+        "title": "k3sm",
+        "sub1": "runtimed",
+        "sub2": "darwin-net"
+      },
+      "right": {
+        "title": "POD",
+        "sub": "arm64"
+      },
+      "status": "pre-1.0 \u00b7 macOS arm64 native",
+      "status_accent": "teal",
+      "status_pulse": true
+    },
+    "alt": "k3sm -- k3sm on Apple Silicon. Native Darwin pods."
+  },
+  "nav": [
+    {
+      "label": "k3sm.io",
+      "url": "https://k3sm.io",
+      "accent": "cyan"
+    },
+    {
+      "label": "Quickstart",
+      "url": "https://github.com/k3sm-io/k3sm/blob/main/docs/user/quickstart.md",
+      "accent": "teal"
+    },
+    {
+      "label": "Limitations",
+      "url": "https://github.com/k3sm-io/k3sm/blob/main/docs/user/limitations.md",
+      "accent": "amber"
+    },
+    {
+      "label": "Discussions",
+      "url": "https://github.com/k3sm-io/k3sm/discussions",
+      "accent": "blue"
+    }
+  ],
+  "cards": [
+    {
+      "eyebrow": "DISTRIBUTION  \u00b7  SINGLE BINARY",
+      "title": "k3sm-io/k3sm",
+      "accent": "cyan",
+      "url": "https://github.com/k3sm-io/k3sm",
+      "lines": [
+        "CLI, Virtual Kubelet node, and embedded Kubernetes",
+        "apiserver, scheduler, and controller-manager."
+      ],
+      "footer": "v0.2.3 PRE-RELEASE  \u00b7  APACHE-2.0"
+    },
+    {
+      "eyebrow": "RUNTIME DAEMON  \u00b7  SEATBELT",
+      "title": "k3sm-io/runtimed",
+      "accent": "blue",
+      "url": "https://github.com/k3sm-io/runtimed",
+      "lines": [
+        "Seatbelt confinement, APFS clonefile image layers,",
+        "posix_spawn supervision, and opt-in vm RuntimeClass."
+      ],
+      "footer": "NATIVE DARWIN + OPT-IN MICRO-VM"
+    },
+    {
+      "eyebrow": "POD NETWORKING  \u00b7  USERSPACE",
+      "title": "k3sm-io/darwin-net",
+      "accent": "teal",
+      "url": "https://github.com/k3sm-io/darwin-net",
+      "lines": [
+        "Loopback IP-per-pod on lo0, Service proxy,",
+        "WireGuard mesh, and DYLD DNS/bind interposition."
+      ],
+      "footer": "NO KERNEL CONTAINER NAMESPACE"
+    },
+    {
+      "eyebrow": "CONTRACTS & GUEST  \u00b7  PINNED",
+      "title": "apis & linux-guest",
+      "accent": "amber",
+      "url": "https://github.com/k3sm-io/apis",
+      "lines": [
+        "Shared gRPC/CRD contracts plus reproducible",
+        "sha256-pinned linux/arm64 guest kernel releases."
+      ],
+      "footer": "apis -> runtimed + darwin-net -> k3sm"
+    }
+  ]
+}
