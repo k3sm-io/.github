@@ -1,6 +1,6 @@
 <!-- markframe:start -->
 <p align="center">
-  <img src="./brand/readme/hero.svg" width="100%" alt="k3sm -- k3sm on Apple Silicon. Native Darwin pods."/>
+  <img src="./brand/readme/hero.svg" width="100%" alt="k3sm: k3sm on Apple Silicon. Native Darwin pods."/>
 </p>
 
 <p align="center">
