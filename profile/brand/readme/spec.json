@@ -105,7 +105,7 @@
         "CLI, Virtual Kubelet node, and embedded Kubernetes",
         "apiserver, scheduler, and controller-manager."
       ],
-      "footer": "v0.2.3 PRE-RELEASE  \u00b7  APACHE-2.0"
+      "footer": "v0.3.1 PRE-RELEASE  \u00b7  APACHE-2.0"
     },
     {
       "eyebrow": "RUNTIME DAEMON  \u00b7  SEATBELT",

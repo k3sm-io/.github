@@ -9,5 +9,5 @@
   <text x="22" y="98" fill="#9aa1a9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5">apiserver, scheduler, and controller-manager.</text>
 
   <line x1="22" y1="126" x2="400" y2="126" stroke="#23262c" stroke-width="1"/>
-  <text x="22" y="144" fill="#6b7177" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5">v0.2.3 PRE-RELEASE  ·  APACHE-2.0</text>
+  <text x="22" y="144" fill="#6b7177" font-family="'SFMono-Regular', ui-monospace, Menlo, Consolas, monospace" font-size="10.5">v0.3.1 PRE-RELEASE  ·  APACHE-2.0</text>
 </svg>
